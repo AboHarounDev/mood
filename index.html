@@ -331,7 +331,7 @@ for(var ci=0; ci<CATEGORIES.length; ci++){
 }
 
 var AR_DIGITS = "٠١٢٣٤٥٦٧٨٩";
-function arNum(n){ return String(n).replace(/[0-9]/g, function(d){ return AR_DIGITS[+d]; }); }
+function arNum(n){ return String(n); }
 function priceLabel(name){
   if(!(name in PRICES)) return "";
   return arNum(PRICES[name]) + " ل.س";
