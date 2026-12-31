@@ -13,7 +13,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Fetch site files
         run: |
-          curl -sL -o site.zip https://github.com/AboHarounDev/mood/releases/download/site5/mood-index-v5.zip
+          curl -sL -o site.zip https://github.com/AboHarounDev/mood/releases/download/site6/mood-index-v6.zip
           unzip -o site.zip -d .
           rm -f site.zip
       - name: Commit
